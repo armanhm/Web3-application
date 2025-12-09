@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+web3
+python-multipart
+requests
+chromadb
+langchain
+langchain-community
+sentence-transformers
+pydantic
+pydantic-settings
+python-dotenv

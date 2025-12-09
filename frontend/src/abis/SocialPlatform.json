@@ -1,0 +1,4 @@
+[
+    "function createPost(string memory _contentHash) external",
+    "event PostCreated(uint256 indexed postId, address indexed author, string contentHash, uint256 timestamp)"
+]
